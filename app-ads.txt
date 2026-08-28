@@ -1,4 +1,5 @@
 google.com, pub-6043541013697608, DIRECT, f08c47fec0942fa0
+google.com, pub-8666979957353930, DIRECT, f08c47fec0942fa0
 brightcom.com, 23120, RESELLER
 dauup.com, 34222, RESELLER, 4daba13e2b0dfd9
 indexexchange.com, 214183, RESELLER, 50b1c356f2c5c8fc
