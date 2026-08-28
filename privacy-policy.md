@@ -102,12 +102,12 @@ AdMob may collect and process certain information, including:
 
 Ads may be personalized or non-personalized depending on your region and consent choices.
 
-For users in the European Economic Area (EEA), the United Kingdom, and Switzerland, we request user consent before serving personalized advertisements in accordance with GDPR.
+For users in the European Economic Area (EEA), the United Kingdom, and Switzerland, we use Google's User Messaging Platform (UMP) to request your consent before serving personalized advertisements, in accordance with GDPR. This message is shown the first time you open the app from those regions.
 
 **Users may:**
 
-- Accept or reject personalized ads
-- Change consent preferences where applicable
+- Accept or decline personalized ads at that time
+- Change their ad consent choice at any time afterward, from **Settings → Ad Consent** within the app
 
 Users who activate a valid premium key will not be shown ads while that key remains active.
 
@@ -122,6 +122,12 @@ More information:
 ## App Updates
 
 The app uses Google Play's official in-app update service to check whether a newer version is available and, where required, to prompt you to update. This check is handled entirely by Google Play and does not involve any data collection by us beyond what Google Play itself already has as your app store.
+
+---
+
+## Maintenance Mode
+
+From time to time, the app may display a maintenance screen (with a message explaining the reason) while we perform updates on our backend systems. This does not involve any additional data collection — it simply checks a status flag to determine whether the app is temporarily unavailable.
 
 ---
 
